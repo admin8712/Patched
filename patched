@@ -1,23 +1,14 @@
 {
   "contact": "andinidini99978@gmail.com",
+  "banned_ips": [],
   "keys": [
     {
-      "key": "KEY-1BULAN-001",
-      "plan": "1 bulan",
-      "expires": "2027-01-14",
-      "active": true
-    },
-    {
-      "key": "KEY-1TAHUN-001",
-      "plan": "1 tahun",
-      "expires": "2027-12-14",
-      "active": true
-    },
-    {
-      "key": "KEY-LIFETIME-001",
-      "plan": "seumur hidup",
-      "expires": "seumur hidup",
-      "active": true
+      "key": "Jonatan-VIP-001",
+      "plan": "VIP ACCESS",
+      "active": true,
+      "banned": false,
+      "ban_reason": "",
+      "expires": "2027-12-31"
     }
   ]
 }
